@@ -2,7 +2,7 @@
 
 # Suketh Ankeshwar
 
-**M.S. Computer Science @ UMass Amherst · GPA 4.0**
+**M.S. Computer Science @ UMass Amherst ·
 **Graduate Researcher @ Amazon · IIT Guwahati Alumnus**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-suketh--ankeshwar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/suketh-ankeshwar)
